@@ -324,6 +324,30 @@ const dialogueData = [
   {
     isFeatured: true,
     category: {
+      ne: "कान्तिपुर",
+      en: "Kantipur",
+    },
+    title: {
+      ne: "नेकपाले सोध्यो : हाम्रो प्रधानमन्त्री कहाँ हुनुहुन्छ ?",
+      en: "The CPN asked: Where is our Prime Minister?",
+    },
+    description: {
+      ne: "नेकपाका सांसद गोपाल शर्माले सोधे : प्रधानमन्त्री के गर्दै हुनुहुन्छ ? न संसद्लाई जानकारी छ, न कसैलाई जानकारी छ । राज्य कहाँ छ ?",
+      en: "CPN MP Gopal Sharma asked: What is the Prime Minister doing? Neither the parliament is informed, nor anyone is informed. Where is the state?",
+    },
+    link: "https://ekantipur.com/news/2026/07/30/the-ncp-asked-where-is-our-prime-minister-53-14.html?sfnsn=mo&fbclid=IwY2xjawTixkNwZG9mBWV4dG4DYWVtAjExAHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR5MGiJKfQRatQ2eHNnxkjOp-mEJlnQkvLfunFteIcu9OCxBhcHHYZzPi9jwTg_aem_I-aelosEwsy3YV8Jjus9Iw",
+    image:
+      "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/politics/gopal-sharma-3072026080712-1000x0.jpg&w=1001&h=0",
+    mediaIcon: "fas fa-newspaper",
+    actionText: {
+      ne: "पढ्नुहोस्",
+      en: "Read more",
+    },
+    actionIcon: "fas fa-external-link-alt",
+  },
+  {
+    isFeatured: false,
+    category: {
       ne: "पोष्ट",
       en: "Post",
     },
@@ -398,6 +422,121 @@ const dialogueData = [
 ];
 const youtubeVideosData = [
   {
+    videoId: "hZMH4JITnqk",
+    title: {
+      ne: "फेरि पनि भूकम्प प्रभावित जनताको समस्याबारे | विशेष समय | साउन २२ २०८३",
+      en: "Again on the Problems of Earthquake Affected People | Special Time | July 22, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "विशेष समय",
+        en: "Special Time",
+      },
+    ],
+    stat: "",
+    isFeatured: true,
+  },
+  {
+    videoId: "d4IWdZ7Oivw",
+    title: {
+      ne: "साउन १४ २०८३",
+      en: "July 30, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "",
+        en: "",
+      },
+    ],
+    stat: "",
+    isFeatured: false,
+  },
+  {
+    videoId: "b1RYdtaDRVo",
+    title: {
+      ne: "विशेष समय | असार ३० २०८३",
+      en: "Special Time | July 14, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "विशेष समय",
+        en: "Special Time",
+      },
+    ],
+    stat: "",
+    isFeatured: false,
+  },
+  {
+    videoId: "XB5j2BM6aZA",
+    title: {
+      ne: "शुन्य समय | असार २५ २०८३",
+      en: "Zero Hour | July 9, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "",
+        en: "",
+      },
+    ],
+    stat: "",
+    isFeatured: false,
+  },
+
+  {
+    videoId: "cXWgb9-vYAg",
+    title: {
+      ne: "अर्थ विधेयकबारे धारणा | असार ०५ २०८३",
+      en: "View on the Finance Bill, 2026 | June 19, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "",
+        en: "",
+      },
+    ],
+    stat: "",
+    isFeatured: false,
+  },
+  {
+    videoId: "3kskYGL6WtU",
+    title: {
+      ne: "प्रधानमन्त्रीज्यू, संसदमा जबाफ दिनुहोस । असार ०३ २०८३",
+      en: "Prime Minister, answer in the parliament. | June 17, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "",
+        en: "",
+      },
+    ],
+    stat: "",
+    isFeatured: false,
+  },
+  {
     videoId: "WcuTTiSa4Bk",
     title: {
       ne: "विनियोजन विधेयक, २०८३ को विभिन्न शीर्षकहरूमाथिको छलफल | असार ०२ २०८३",
@@ -414,7 +553,7 @@ const youtubeVideosData = [
       },
     ],
     stat: "",
-    isFeatured: true,
+    isFeatured: false,
   },
   {
     videoId: "akNCbKYFthU",
