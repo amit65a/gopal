@@ -324,6 +324,30 @@ const dialogueData = [
   {
     isFeatured: true,
     category: {
+      ne: "अनलाइनखबर",
+      en: "OnlineKhabar",
+    },
+    title: {
+      ne: "सांसदद्वय शर्मा र तामाङले उठाएको विषयमा ३ दिनभित्र जवाफ दिन सरकारलाई सभामुखको निर्देशन",
+      en: "Speaker directs government to respond within 3 days on issues raised by Sharma and Tamang",
+    },
+    description: {
+      ne: "सभामुख डोलप्रसाद अर्यालले प्रतिनिधिसभामा सांसदद्धय गोपाल शर्मा र आशिका तामाङले उठाएको विषयमा तीन दिनभित्र जवाफ दिन सरकारलाई निर्देश गरेका छन् ।",
+      en: "Speaker Dol Prasad Aryal has directed the government to respond to the demands raised by lawmakers Gopal Sharma and Ashika Tamang in the House of Representatives within three days.",
+    },
+    link: "https://www.onlinekhabar.com/2026/08/1998037/speaker-directs-government-to-respond-to-issues-raised-by-mps-sharma-and-tamang-within-3-days",
+    image:
+      "https://www.onlinekhabar.com/wp-content/uploads/2026/07/Dp-aryal-2.jpg",
+    mediaIcon: "fas fa-newspaper",
+    actionText: {
+      ne: "पढ्नुहोस्",
+      en: "Read more",
+    },
+    actionIcon: "fas fa-external-link-alt",
+  },
+  {
+    isFeatured: false,
+    category: {
       ne: "कान्तिपुर",
       en: "Kantipur",
     },
@@ -422,6 +446,82 @@ const dialogueData = [
 ];
 const youtubeVideosData = [
   {
+    videoId: "0ILqxkXHXq4",
+    title: {
+      ne: "आकस्मिक समय | भदौ १८ २०८३",
+      en: "Contingency Time | September 18, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "आकस्मिक समय",
+        en: "Contingency Time",
+      },
+    ],
+    stat: "",
+    isFeatured: true,
+  },
+  {
+    videoId: "fm93llUQfLk",
+    title: {
+      ne: "आकस्मिक समय | भदौ ३ २०८३",
+      en: "Contingency Time | September 3, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "आकस्मिक समय",
+        en: "Contingency Time",
+      },
+    ],
+    stat: "",
+    isFeatured: false,
+  },
+  {
+    videoId: "IEBLOlO6e_w",
+    title: {
+      ne: "नियमापत्ति | भदौ १ २०८३",
+      en: "Rule | August 18, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "नियमापत्ति",
+        en: "Rule",
+      },
+    ],
+    stat: "",
+    isFeatured: false,
+  },
+  {
+    videoId: "wwGSXbbHiOY",
+    title: {
+      ne: "दलको तर्फबाट धारणा | साउन २६ २०८३",
+      en: "Opinion on behalf of the party | August 10, 2026",
+    },
+    desc: {
+      ne: "",
+      en: "",
+    },
+    tags: [
+      {
+        ne: "दलको तर्फबाट धारणा",
+        en: "Opinion on behalf of the party",
+      },
+    ],
+    stat: "",
+    isFeatured: false,
+  },
+  {
     videoId: "hZMH4JITnqk",
     title: {
       ne: "फेरि पनि भूकम्प प्रभावित जनताको समस्याबारे | विशेष समय | साउन २२ २०८३",
@@ -438,7 +538,7 @@ const youtubeVideosData = [
       },
     ],
     stat: "",
-    isFeatured: true,
+    isFeatured: false,
   },
   {
     videoId: "d4IWdZ7Oivw",
